@@ -1,0 +1,22 @@
+[general]
+name=Ipomoea EO Classifier
+qgisMinimumVersion=4.0.3
+description=Spectral index + Random Forest classification of invasive Ipomoea (or other target species) from Sentinel-2 or similar multiband imagery, with optional texture/canopy-structure features and vectorized area output.
+version=0.3.0
+author=Rotich
+email=
+
+about=Wraps a 3-phase roadmap in a QGIS dock widget: Phase 1 spectral index + Random Forest classification, and Phase 3 optional texture/canopy-structure features (local std, local entropy, GLCM contrast/homogeneity) for when a target species looks spectrally similar to co-occurring vegetation but differs structurally. Training points, target raster, and output layers are selected directly from your project without leaving QGIS. Built for QGIS 4.0.3+ (Qt6). Designed for rangeland invasive-species mapping (developed against a Kajiado County Ipomoea use case) but works for any two-or-more-class spectral classification problem.
+
+tracker=
+repository=
+homepage=
+
+category=Raster
+tags=python,raster,classification,machine learning,random forest,vegetation,invasive species,remote sensing,ndvi,texture,glcm
+
+icon=icon.png
+experimental=True
+deprecated=False
+
+hasProcessingProvider=no
